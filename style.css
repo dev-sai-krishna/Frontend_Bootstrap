@@ -1,0 +1,50 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: poppins, sans-serif;
+}
+
+/* navbar */
+
+.navbar-brand{
+    font-size: 25px;
+    font-weight: bold;
+    padding-left: 50px;
+}
+
+ul{
+    font-weight: 600;
+    padding-right: 50px;
+}
+
+.nav-link:hover{
+    border-bottom: 2px solid rgb(68, 5, 196);
+    transition: .1s;
+}
+
+/* services */
+
+.services{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* contact */
+
+.Contact{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* services */
+
+.image{
+    cursor: pointer;
+}
+
+.image:hover{
+    scale: .99;
+}
